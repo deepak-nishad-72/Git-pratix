@@ -1,3 +1,3 @@
 # Git-pratix
 <br>
-hi i am deepak kumar
+hi i am (Deepak nishad)
